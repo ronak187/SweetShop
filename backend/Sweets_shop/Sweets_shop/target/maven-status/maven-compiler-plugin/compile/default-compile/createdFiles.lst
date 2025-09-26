@@ -1,0 +1,7 @@
+com\incubytes\sweetsshop\repository\UserRepository.class
+com\incubytes\sweetsshop\SweetsShopApplication.class
+com\incubytes\sweetsshop\model\Sweet.class
+com\incubytes\sweetsshop\repository\SweetRepository.class
+com\incubytes\sweetsshop\model\User.class
+com\incubytes\sweetsshop\config\SecurityConfig.class
+com\incubytes\sweetsshop\controller\SweetController.class
